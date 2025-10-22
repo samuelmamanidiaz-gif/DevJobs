@@ -1,0 +1,78 @@
+body{
+    background-color: #030029 ;
+    color: #E7E6FF ;
+    font-family: Verdana;
+    text-align: center;
+}
+.navbar{
+    color: #948DFF ;
+    display: flex;
+    justify-content: space-evenly;
+}
+a{
+    color: #E7E6FF;
+    align-items: center;
+}
+.cabeza_i{
+    display: flex;
+    justify-content: start;
+    margin-left: 0px;
+    margin-right: auto;
+}
+.span1{
+    width: 75px;
+    height: 60px;
+    background-color: #040075;
+    border-radius: 5px;
+}
+.span2{
+    color: #E7E6FF;
+}
+.cabeza_c{
+    display: inline;
+}
+.navbar ul a{
+    display: inline;
+    color: #040075;
+    justify-content: center;
+}
+.cabeza_d{
+    margin-left: auto;
+    margin-right: 0px;
+}
+.boton1 ,.boton2{
+    background-color: #020075;
+    width: 110px;
+    height: 65px;
+    font-size: 20px;
+    border-radius: 20px;
+}
+/*acaba el encabezado*/
+.fondo{
+    height: 750px;
+    background-image: url(../Img/Computadora.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.contenido1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+.buscador{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 100px;
+}
+.articulos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+.articulos span{
+    padding: 60px;
+}
